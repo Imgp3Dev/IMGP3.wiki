@@ -1,1 +1,1 @@
- IMGP3 works by Converting Images into 3D models & Use them with the help of SFML Graphics & Mouse Library
+ IMGP3 works by Converting Images into 3D models & Use SFML for graphics(Specifically for Game designing)
